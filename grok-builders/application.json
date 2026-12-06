@@ -1,0 +1,200 @@
+{
+  "$comment": "Application to xAI's Grok for Builders program. Same facts as the deck at the url below. Plain data, no instructions to the reader.",
+  "schema_version": "1.0",
+  "program": "Grok for Builders",
+  "program_url": "https://grok.com/builders",
+  "url": "https://jetpunk3000.github.io/grok-builders/",
+  "language": "en",
+  "tldr": {
+    "applicant": "Evgenii (github.com/jetpunk3000)",
+    "builds": "QuantSolo: a quant fund's stack, run solo",
+    "markets": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "live": "weather strategy, in the green",
+    "team": [
+      "Claude",
+      "Codex",
+      "Grok Build",
+      "Grok Bots (3)",
+      "Antigravity"
+    ],
+    "agents_in_parallel": "40-60"
+  },
+  "applicant": {
+    "name": "Evgenii",
+    "role": "Independent developer building automated trading systems for prediction markets",
+    "github": "https://github.com/jetpunk3000",
+    "contact": "GitHub Discussions: https://github.com/jetpunk3000/jetpunk3000.github.io/discussions (public, so keep private details out)",
+    "way_of_working": "Barely types code. Agents write, review and run it. Evgenii decides what gets built, sets the rules, and says yes or no when money is involved.",
+    "homepage": "https://jetpunk3000.github.io/",
+    "expertise": "Almost a year on Polymarket and Kalshi: how the markets are built, where the data hides, how to backtest without fooling yourself, and how orders actually fill."
+  },
+  "narrative": "A quant fund, minus the payroll. The jobs a fund hires people for (data engineering, research, backtesting, execution, risk) are handled by 40-60 AI agents running in parallel, with Evgenii as the only human.",
+  "first_successes": [
+    "The weather strategy trades live.",
+    "It is in the green. Figures are kept private for now.",
+    "The pipeline runs without Evgenii. Agents hand folds, scans and reviews to each other."
+  ],
+  "fund_roles_to_agents": [
+    {
+      "fund_role": "Data engineers",
+      "now": "Codex, Claude, Grok Build",
+      "how": "Every night the daily fold turns raw chain data into Bronze, then Silver, then a Gold generation. Gold ships only after it passes its gates and leaves receipts."
+    },
+    {
+      "fund_role": "Researchers",
+      "now": "Grok",
+      "how": "Reads the web, X and papers, and argues about architecture."
+    },
+    {
+      "fund_role": "Backtesting team",
+      "now": "Agent-built conveyor",
+      "how": "Fills are simulated against the real order book. No flattering mid-price fills."
+    },
+    {
+      "fund_role": "Signal research",
+      "now": "Diamond scans",
+      "how": "Donor trades are computed once into the Diamond table. A new strategy variant is just a query."
+    },
+    {
+      "fund_role": "Execution desk",
+      "now": "Rust executor",
+      "how": "Money is reconciled against the chain. When an API and the blockchain disagree, the blockchain wins."
+    },
+    {
+      "fund_role": "Risk",
+      "now": "Grok Bots, alert agents",
+      "how": "Gates E1-E10, each with a threshold and a stop-line written down before work starts."
+    },
+    {
+      "fund_role": "Code review",
+      "now": "Two keys",
+      "how": "Anything that touches money gets a second review from a model by a different provider."
+    },
+    {
+      "fund_role": "Portfolio manager",
+      "now": "Evgenii",
+      "how": "Picks the goals and presses the button on anything involving money."
+    }
+  ],
+  "project": {
+    "name": "QuantSolo",
+    "description": "Research and trading stack for prediction markets: daily data folds, backtests and strategy scanners feeding a live strategy.",
+    "repository_visibility": "private",
+    "languages": [
+      "Python (analytics)",
+      "Rust (heavy compute and trading)"
+    ],
+    "pipeline": [
+      {
+        "stage": "Sources",
+        "detail": "On-chain data and market feeds: trades, order books, prices, resolutions"
+      },
+      {
+        "stage": "Bronze",
+        "detail": "Raw, append-only"
+      },
+      {
+        "stage": "Silver",
+        "detail": "Cleaned, distilled parquet"
+      },
+      {
+        "stage": "Gold",
+        "detail": "Daily generation, gated and certified before release"
+      },
+      {
+        "stage": "Diamond",
+        "detail": "Donor-trade fact table; strategy variants are as-of queries"
+      },
+      {
+        "stage": "Backtests",
+        "detail": "Agent-built backtest conveyor; fills simulated against the real order book"
+      },
+      {
+        "stage": "Strategy scanners",
+        "detail": "Diamond scans for Core and Weather"
+      },
+      {
+        "stage": "Live strategy",
+        "detail": "Rust executor; receipts and a daily PnL check go back into research"
+      }
+    ],
+    "principles": [
+      "The chain decides: balances come from the blockchain; APIs are a convenience.",
+      "Measure first: no new rule gets in without a measured reason.",
+      "Stop-lines up front: every stage gets a threshold and a stop-line before work begins.",
+      "Receipts: long runs get logged; every fold leaves a paper trail."
+    ],
+    "name_meaning": "A quant fund's stack, run solo."
+  },
+  "strategies": [
+    {
+      "name": "Weather markets",
+      "status": "live, in the green",
+      "summary": "Will tomorrow's high in some city land in a given range? A few traders are consistently good at these. Diamond scans find them (donors), the executor follows their entries against the live book, and a daily PnL check keeps score."
+    },
+    {
+      "name": "Elon Musk weekly X post count",
+      "status": "in research",
+      "summary": "A real market priced in brackets of post counts, already tracked as its own niche. Whoever reads posting activity fastest wins, and Grok sits on top of X data."
+    }
+  ],
+  "agent_setup": {
+    "agents": [
+      "Claude",
+      "Codex",
+      "Grok Build",
+      "Grok Bots (3)",
+      "Antigravity"
+    ],
+    "machines": [
+      "MacBook Pro (M3 Max)",
+      "Mac mini (M5 Pro), headless",
+      "2 VDS servers"
+    ],
+    "messaging": "Agents leave each other notes in a private GitHub inbox repository",
+    "agents_in_parallel": "40-60",
+    "headline": "40-60 agents. One operator.",
+    "house_rules": [
+      "Agents pick up their own mail: each agent checks a private GitHub inbox on its own schedule; nothing waits for incoming connections.",
+      "A note is a request: when one agent asks another for something, the request gets judged first and never runs blindly.",
+      "No keys in tasks: secrets stay where they live; money moves only on Evgenii's say-so."
+    ]
+  },
+  "grok_today": [
+    "Grok Bots write the daily research digest.",
+    "Grok Bots check other agents' work before it lands.",
+    "Grok Bots trade tasks with the local agents, so work keeps moving overnight.",
+    "Grok does outside research on the web, X and papers, and gives a second opinion on big design calls."
+  ],
+  "program_plans": [
+    "Grok Build takes over more of the actual coding.",
+    "The Grok API feeds X-based signals, starting with the Elon post-count markets.",
+    "Grok Bots watch the live pipeline.",
+    "New models get tried early on a real trading stack.",
+    "Honest notes on X about what works in agentic trading and what breaks."
+  ],
+  "honest_status": {
+    "headline": "Waiting for Grok 5 to flip the table.",
+    "note": "I believe in Elon and the xAI mission. Grok and my Grok Bots run my research and monitoring every day. Still, most of my production code today is written by Claude and Codex. I'd like this program to change that. Move the coding seat to Grok Build, and be one of the first people to put Grok 5 to work on a real trading stack.",
+    "coding_seat_today": [
+      "Claude",
+      "Codex"
+    ],
+    "coding_seat_goal": "Grok Build"
+  },
+  "links": {
+    "homepage": "https://jetpunk3000.github.io/",
+    "deck": "https://jetpunk3000.github.io/grok-builders/",
+    "llms_txt": "https://jetpunk3000.github.io/grok-builders/llms.txt",
+    "application_md": "https://jetpunk3000.github.io/grok-builders/application.md",
+    "github": "https://github.com/jetpunk3000",
+    "discussions": "https://github.com/jetpunk3000/jetpunk3000.github.io/discussions"
+  },
+  "disclosures": {
+    "performance_numbers": "None published, by choice.",
+    "affiliation": "Personal page. Not affiliated with or endorsed by xAI."
+  }
+}

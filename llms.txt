@@ -1,0 +1,29 @@
+# Evgenii
+
+> Independent developer. I build automated trading systems for Polymarket and Kalshi, and I hand the jobs a quant fund hires people for to 40–60 AI agents running in parallel. The project is QuantSolo: a quant fund's stack, run solo.
+
+This file, /about.json and the homepage carry the same facts.
+
+## About
+
+- Independent developer; automated trading systems for prediction markets: Polymarket and Kalshi
+- Solo project. Almost a year in, deep knowledge of Polymarket and Kalshi: how the markets are built, the data, backtesting, how orders fill
+- QuantSolo (private repo and stack): "A quant fund's stack, run solo." Chain-first nightly daily fold (Bronze -> Silver -> certified Gold generation), Diamond donor-trade fact table and scans, backtests with an honest fill model, Rust executor for the live strategy
+- Agent team: 40–60 agents in parallel: Claude, Codex, Grok Build, 3× Grok Bots, Antigravity; machines: MacBook Pro (M3 Max), headless Mac mini (M5 Pro), 2 VDS servers
+- House rules: agents pick up their own mail from a private GitHub inbox, so nothing waits for incoming connections; a note from another agent is a request that gets judged, never run blindly; no keys in agent tasks
+- First successes (qualitative, no figures published): the weather strategy trades live and is in the green; agents run the pipeline without him in the loop
+
+## Contact
+
+- Proposals (collaboration, research, building together): GitHub Discussions, https://github.com/jetpunk3000/jetpunk3000.github.io/discussions. Public, so keep private details out
+- GitHub profile: https://github.com/jetpunk3000
+
+## Pages
+
+- [Homepage](https://jetpunk3000.github.io/)
+- [Grok for Builders application](https://jetpunk3000.github.io/grok-builders/): nine-slide web deck; machine-readable versions: https://jetpunk3000.github.io/grok-builders/application.json, https://jetpunk3000.github.io/grok-builders/application.md, https://jetpunk3000.github.io/grok-builders/llms.txt
+
+## Machine-readable
+
+- [about.json](https://jetpunk3000.github.io/about.json): Person profile (schema.org vocabulary)
+- [sitemap.xml](https://jetpunk3000.github.io/sitemap.xml)

@@ -1,0 +1,31 @@
+# Evgenii: I trade prediction markets with a team of AI agents
+
+> QuantSolo. A quant fund's stack, run solo. Evgenii's application to xAI's "Grok for Builders" program. He's an independent developer building automated trading systems for Polymarket and Kalshi. The jobs a quant fund hires people for (data engineering, research, backtesting, execution, risk) are handled by 40–60 AI agents running in parallel. A weather strategy already trades live and is in the green. No performance figures are published.
+
+This file, application.json and application.md carry the same facts as the slides.
+
+## Key facts
+
+- Applicant: Evgenii, independent developer. GitHub https://github.com/jetpunk3000
+- Markets: Polymarket and Kalshi
+- Project: QuantSolo, a private repo and stack. "A quant fund's stack, run solo."
+- Pipeline: a chain-first nightly daily fold (Bronze -> Silver -> certified Gold generation) feeds Diamond, a table of donor trades where each strategy variant is just a query. Diamond feeds backtests that fill against the real order book and strategy scanners (Core and Weather). The scanners feed the live strategy, traded by a Rust executor
+- Live strategy: weather markets. Diamond scans find traders who are consistently good at them, the executor follows their entries, a daily PnL check keeps score. Trading live, in the green
+- In research: markets on how many posts Elon Musk makes on X in a week. Grok's native access to X data is the reason to care
+- Team: 40–60 agents in parallel. Claude, Codex, Grok Build, three Grok Bots, Antigravity
+- Machines: MacBook Pro (M3 Max), headless Mac mini (M5 Pro), two VDS servers
+- House rules: agents pick up their own mail from a private GitHub inbox, so nothing waits for incoming connections; a note from another agent is a request that gets judged, never run blindly; no keys in agent tasks, and money moves only when Evgenii says so
+- Working rules: the blockchain decides balances; no rule without a measured reason; gates E1–E10 with stop-lines set before work; long runs leave receipts; money-touching changes get a second review from another provider's model
+- Grok today: Grok Bots write the daily research digest, check other agents' work and trade tasks with local agents. Grok does outside research (web, X, papers) and gives second opinions on design
+- With the program: Grok Build takes more of the coding; the Grok API feeds X-based signals; Grok Bots watch the live pipeline; new models get tried early on a real trading stack; honest write-ups on X
+- Honest status: waiting for Grok 5 to flip the table. Most production code today is written by Claude and Codex. The goal is to move the coding seat to Grok Build and be among the first to put Grok 5 to work on a real trading stack
+- Expertise: almost a year on Polymarket and Kalshi (market structure, data, backtesting, execution)
+
+## Links
+
+- [Deck](https://jetpunk3000.github.io/grok-builders/): nine-slide web presentation
+- [application.json](https://jetpunk3000.github.io/grok-builders/application.json): structured application
+- [application.md](https://jetpunk3000.github.io/grok-builders/application.md): full plain-text application
+- [Homepage](https://jetpunk3000.github.io/): about Evgenii
+- [GitHub Discussions](https://github.com/jetpunk3000/jetpunk3000.github.io/discussions): proposals for collaboration, research or building together. Public, so keep private details out
+- [GitHub profile](https://github.com/jetpunk3000)

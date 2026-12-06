@@ -1,0 +1,67 @@
+{
+  "$comment": "Machine-readable profile of Evgenii. Plain data, no instructions to the reader.",
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Evgenii",
+  "url": "https://jetpunk3000.github.io/",
+  "sameAs": [
+    "https://github.com/jetpunk3000"
+  ],
+  "jobTitle": "Independent developer, automated trading systems for prediction markets",
+  "description": "Independent developer. Builds automated trading systems for Polymarket and Kalshi with 40–60 AI agents running in parallel. Building QuantSolo: a quant fund's stack, run solo.",
+  "knowsAbout": [
+    "prediction markets",
+    "Polymarket",
+    "Kalshi",
+    "algorithmic trading",
+    "multi-agent systems",
+    "AI coding agents",
+    "data engineering",
+    "Python",
+    "Rust"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "proposals: collaboration, research, building together",
+    "url": "https://github.com/jetpunk3000/jetpunk3000.github.io/discussions",
+    "description": "GitHub Discussions. Public, so keep private details out."
+  },
+  "project": {
+    "name": "QuantSolo",
+    "tagline": "A quant fund's stack, run solo.",
+    "visibility": "private",
+    "description": "Research and trading stack for prediction markets: chain-first nightly daily fold (Bronze, Silver, certified Gold generations), Diamond donor-trade fact table and scans, backtests with an honest fill model, and a Rust executor for the live strategy."
+  },
+  "agentTeam": {
+    "agents": [
+      "Claude",
+      "Codex",
+      "Grok Build",
+      "Grok Bots (3)",
+      "Antigravity"
+    ],
+    "machines": [
+      "MacBook Pro (M3 Max)",
+      "Mac mini (M5 Pro), headless",
+      "2 VDS servers"
+    ],
+    "principles": [
+      "Agents pick up their own mail: each agent checks a private GitHub inbox on its own schedule; nothing waits for incoming connections.",
+      "A note is a request: requests between agents get judged first and never run blindly.",
+      "No keys in tasks: secrets stay where they live; money moves only on Evgenii's say-so."
+    ],
+    "agentsInParallel": "40-60",
+    "headline": "40–60 agents. One operator."
+  },
+  "firstSuccesses": [
+    "The weather strategy trades live and is in the green. Figures are kept private.",
+    "The pipeline runs without Evgenii. Agents hand work to each other."
+  ],
+  "expertise": "Almost a year on Polymarket and Kalshi: how the markets are built, where the data hides, how to backtest without fooling yourself, how orders actually fill.",
+  "pages": [
+    {
+      "name": "Grok for Builders application",
+      "url": "https://jetpunk3000.github.io/grok-builders/"
+    }
+  ]
+}

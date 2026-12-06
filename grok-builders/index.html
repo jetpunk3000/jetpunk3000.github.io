@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en" class="deck">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evgenii · I trade prediction markets with a team of AI agents · Grok for Builders application</title>
+<meta name="description" content="A quant fund's stack, run solo. Evgenii builds QuantSolo, a prediction-market trading stack for Polymarket and Kalshi, with 40–60 AI agents running in parallel. A weather strategy already trades live.">
+<meta name="author" content="Evgenii (GitHub: jetpunk3000)">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0a0906">
+<!-- Canonical: https://jetpunk3000.github.io/grok-builders/ · site root: https://jetpunk3000.github.io/ (see /README.md) -->
+<link rel="canonical" href="https://jetpunk3000.github.io/grok-builders/">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<link rel="alternate" type="application/json" href="application.json" title="Machine-readable application">
+<link rel="alternate" type="text/markdown" href="application.md" title="Plain-text application">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A quant fund, minus the payroll">
+<meta property="og:description" content="A quant fund's stack, run solo. Evgenii's application to Grok for Builders: QuantSolo, 40–60 agents in parallel, a weather strategy trading live.">
+<meta property="og:url" content="https://jetpunk3000.github.io/grok-builders/">
+<meta property="og:image" content="https://jetpunk3000.github.io/grok-builders/assets/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A quant fund, minus the payroll">
+<meta name="twitter:description" content="A quant fund's stack, run solo. Prediction-market trading with 40–60 agents in parallel: Claude, Codex, Grok Build, 3× Grok Bots, Antigravity.">
+<meta name="twitter:image" content="https://jetpunk3000.github.io/grok-builders/assets/og-image.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0906'/%3E%3Cpath d='M10 44 C22 44 24 20 32 20 S42 44 54 44' stroke='%23ffb547' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "#evgenii",
+      "name": "Evgenii",
+      "jobTitle": "Independent developer, automated trading systems for prediction markets",
+      "url": "https://jetpunk3000.github.io/",
+      "sameAs": ["https://github.com/jetpunk3000"],
+      "knowsAbout": ["prediction markets", "Polymarket", "Kalshi", "algorithmic trading", "multi-agent systems", "AI coding agents", "data engineering"]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "#quantsolo",
+      "name": "QuantSolo",
+      "description": "A quant fund's stack, run solo. Research and trading stack for prediction markets (Polymarket, Kalshi): chain-first daily data folds (Bronze, Silver, Gold), the Diamond donor-trade table, backtests that fill against the real order book, strategy scanners and a Rust executor. Private repository.",
+      "programmingLanguage": ["Python", "Rust"],
+      "author": {"@id": "#evgenii"},
+      "keywords": "prediction markets, weather markets, backtesting, multi-agent development"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "#application",
+      "name": "Application to Grok for Builders",
+      "about": {"@id": "#quantsolo"},
+      "author": {"@id": "#evgenii"},
+      "inLanguage": "en",
+      "url": "https://jetpunk3000.github.io/grok-builders/",
+      "encoding": [
+        {"@type": "MediaObject", "contentUrl": "https://jetpunk3000.github.io/grok-builders/application.json", "encodingFormat": "application/json"},
+        {"@type": "MediaObject", "contentUrl": "https://jetpunk3000.github.io/grok-builders/application.md", "encodingFormat": "text/markdown"},
+        {"@type": "MediaObject", "contentUrl": "https://jetpunk3000.github.io/grok-builders/llms.txt", "encodingFormat": "text/plain"}
+      ]
+    }
+  ]
+}
+</script>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#s2">Skip to content</a>
+<a class="brand" href="../" title="Back to Evgenii's homepage">← EVGENII · GROK FOR BUILDERS</a>
+
+<main id="deck">
+
+<!-- 1 · HOOK -->
+<section class="slide hero" id="s1" aria-label="Title" data-title="Hook">
+  <div class="bgart" style="background-image:url('assets/hero-curves.webp')" role="img" aria-label="Retro trading desk at night, CRT monitors glowing with amber and green charts"></div>
+  <div class="inner">
+    <p class="kicker reveal"><span class="n">01</span> Grok for Builders application</p>
+    <p class="tagline reveal"><span class="tl-name">QuantSolo</span><span class="tl-text">A quant fund&#39;s stack, <em>run solo.</em></span></p>
+    <h1 class="reveal">I trade prediction markets with a <span class="grad">team of AI agents.</span></h1>
+    <p class="lede sub reveal">I'm Evgenii. A fund would hire data engineers, researchers, a backtesting team, an execution desk and someone to watch alerts at night. I have 40–60 agents running in parallel instead. And a weather strategy that already trades live.</p>
+    <div class="pills reveal">
+      <span class="pill"><i></i>Weather strategy live, in the green</span>
+      <span class="pill">Polymarket and Kalshi</span>
+      <span class="pill">40–60 agents in parallel</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · ABOUT -->
+<section class="slide" id="s2" aria-label="About me" data-title="About">
+  <div class="glow" style="background:var(--amber);left:-20vw;top:-20vw"></div>
+  <div class="inner split">
+    <div>
+      <p class="kicker reveal"><span class="n">02</span> About me</p>
+      <h2 class="reveal">Hi, I'm <span class="grad">Evgenii.</span></h2>
+      <p class="lede reveal">I build automated trading systems for prediction markets, mostly Polymarket and Kalshi. I barely type code anymore. Agents write it, review it and run it. My job is to decide what gets built, set the rules, and say yes or no when money is involved.</p>
+      <div class="facts reveal">
+        <div class="fact"><b>Markets</b><span>Polymarket and Kalshi</span></div>
+        <div class="fact"><b>Agents</b><span>40–60 in parallel. Claude, Codex, Grok Build, three Grok Bots and Antigravity.</span></div>
+        <div class="fact"><b>Machines</b><span>A MacBook Pro (M3 Max), a headless Mac mini (M5 Pro) and two VDS servers</span></div>
+      </div>
+    </div>
+    <div>
+      <p class="tag reveal">So far</p>
+      <div class="wins reveal">
+        <div class="win"><span class="chk">✓</span><div><strong>The weather strategy trades live</strong><small>Real money, real order books, every day.</small></div></div>
+        <div class="win"><span class="chk">✓</span><div><strong>It's in the green</strong><small>I keep the figures to myself for now.</small></div></div>
+        <div class="win"><span class="chk">✓</span><div><strong>The pipeline runs without me</strong><small>Agents hand folds, scans and reviews to each other. I mostly read the summaries.</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · QUANT FUND, MINUS THE PAYROLL -->
+<section class="slide" id="s3" aria-label="A quant fund, minus the payroll" data-title="The idea">
+  <div class="glow" style="background:var(--green);right:-25vw;bottom:-30vw;opacity:.08"></div>
+  <div class="inner">
+    <p class="kicker reveal"><span class="n">03</span> The idea</p>
+    <h2 class="reveal">A quant fund, <span class="grad">minus the payroll.</span></h2>
+    <p class="intro reveal">Here's who does what. The right column is how it actually works in QuantSolo.</p>
+    <table class="fund reveal">
+      <thead><tr><th scope="col">At a fund</th><th scope="col">In my setup</th><th scope="col">What that looks like</th></tr></thead>
+      <tbody>
+        <tr><td>Data engineers</td><td>Codex · Claude · Grok Build</td><td>Every night the daily fold turns raw chain data into Bronze, then Silver, then a Gold generation. Gold ships only after it passes its gates and leaves receipts.</td></tr>
+        <tr><td>Researchers</td><td>Grok</td><td>Reads the web, X and papers for me, and argues with me about architecture.</td></tr>
+        <tr><td>Backtesting team</td><td>An agent-built conveyor</td><td>Fills are simulated against the real order book. No flattering mid-price fills.</td></tr>
+        <tr><td>Signal research</td><td>Diamond scans</td><td>Donor trades get computed once into the Diamond table. A new strategy variant is just a query, so I can test a whole tree of them in an evening.</td></tr>
+        <tr><td>Execution desk</td><td>A Rust executor</td><td>Money is reconciled against the chain. When an API and the blockchain disagree, the blockchain wins.</td></tr>
+        <tr><td>Risk</td><td>Grok Bots · alert agents</td><td>Gates E1–E10. Each one has a threshold and a stop-line, written down before any work starts.</td></tr>
+        <tr><td>Code review</td><td>Two keys</td><td>Anything that touches money gets a second review from a model by a different provider.</td></tr>
+        <tr class="me"><td>Portfolio manager</td><td>Me</td><td>I pick the goals and press the button on anything involving money.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 4 · QUANTSOLO -->
+<section class="slide" id="s4" aria-label="QuantSolo pipeline" data-title="QuantSolo">
+  <div class="inner">
+    <p class="kicker reveal"><span class="n">04</span> QuantSolo</p>
+    <h2 class="reveal" style="max-width:none">From raw chain data to a <span class="grad">live trade.</span></h2>
+    <figure class="reveal" style="margin-top:6px">
+      <div class="scrollx"><svg class="diagram" viewBox="0 0 1200 330" role="img" aria-labelledby="pipeT pipeD">
+        <title id="pipeT">QuantSolo pipeline</title>
+        <desc id="pipeD">Every night the daily fold takes on-chain data and market feeds into Bronze, then Silver, then a certified Gold generation. Gold feeds Diamond, a table of donor trades. Diamond feeds the backtests and the strategy scanners, and the scanners feed the live strategy, which a Rust executor trades. Receipts and a daily PnL check go back into research.</desc>
+        <defs>
+          <linearGradient id="gv" x1="0" x2="1"><stop offset="0" stop-color="#ffb547"/><stop offset="1" stop-color="#ffd27a"/></linearGradient>
+          <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffb547"/></marker>
+          <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fe3a1"/></marker>
+        </defs>
+        <text x="0" y="14" class="m" fill="#5d5d6b" font-size="12" letter-spacing="2">DAILY FOLD · NIGHTLY</text>
+        <g font-size="18" fill="#f4f4f6">
+          <rect x="0" y="28" width="250" height="96" rx="14" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.16)"/>
+          <text x="20" y="66" font-weight="600">On-chain data + feeds</text><text x="20" y="94" fill="#9a9aa8" font-size="14">trades, books, prices, resolutions</text>
+          <rect x="316" y="28" width="250" height="96" rx="14" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.16)"/>
+          <text x="336" y="66" font-weight="600">Bronze</text><text x="336" y="94" fill="#9a9aa8" font-size="14">raw, append-only</text>
+          <rect x="632" y="28" width="250" height="96" rx="14" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.16)"/>
+          <text x="652" y="66" font-weight="600">Silver</text><text x="652" y="94" fill="#9a9aa8" font-size="14">cleaned, distilled parquet</text>
+          <rect x="948" y="28" width="252" height="96" rx="14" fill="rgba(255,181,71,.10)" stroke="url(#gv)" stroke-width="1.5"/>
+          <text x="968" y="66" font-weight="600">Gold generation</text><text x="968" y="94" fill="#ffd59a" font-size="14">gated, certified, released</text>
+
+          <rect x="948" y="206" width="252" height="96" rx="14" fill="rgba(255,181,71,.10)" stroke="url(#gv)" stroke-width="1.5"/>
+          <text x="968" y="244" font-weight="600">Diamond</text><text x="968" y="272" fill="#ffd59a" font-size="14">donor-trade facts, as-of queries</text>
+          <rect x="632" y="206" width="250" height="96" rx="14" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.16)"/>
+          <text x="652" y="244" font-weight="600">Backtests</text><text x="652" y="272" fill="#9a9aa8" font-size="14">honest fill model</text>
+          <rect x="316" y="206" width="250" height="96" rx="14" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.16)"/>
+          <text x="336" y="244" font-weight="600">Strategy scanners</text><text x="336" y="272" fill="#9a9aa8" font-size="14">Diamond scans: Core + Weather</text>
+          <rect x="0" y="206" width="250" height="96" rx="14" fill="rgba(95,227,161,.08)" stroke="rgba(95,227,161,.55)" stroke-width="1.5"/>
+          <text x="20" y="244" font-weight="600">Live strategy</text><text x="20" y="272" fill="#8fe9bd" font-size="14">Rust executor · weather</text>
+        </g>
+        <g stroke="#ffb547" stroke-width="2" fill="none">
+          <path class="flow-anim" d="M254 76H310" marker-end="url(#ah)"/>
+          <path class="flow-anim" d="M570 76H626" marker-end="url(#ah)"/>
+          <path class="flow-anim" d="M886 76H942" marker-end="url(#ah)"/>
+          <path class="flow-anim" d="M1074 128V200" marker-end="url(#ah)"/>
+          <path class="flow-anim" d="M944 254H888" marker-end="url(#ah)"/>
+          <path class="flow-anim" d="M628 254H572" marker-end="url(#ah)"/>
+          <path class="flow-anim" d="M312 254H256" marker-end="url(#ahg)" stroke="#5fe3a1"/>
+          <path d="M125 202V160Q125 150 135 150H1040" stroke="#5fe3a1" stroke-opacity=".45" stroke-dasharray="3 6" marker-end="url(#ahg)"/>
+        </g>
+        <text x="300" y="166" class="m" fill="#5fe3a1" fill-opacity=".85" font-size="12" letter-spacing="1.5">RECEIPTS AND A DAILY PnL CHECK GO BACK INTO RESEARCH</text>
+      </svg></div>
+      <figcaption class="muted" style="font-size:13px;margin-top:6px">Private repo. Python for analytics, Rust for the heavy stuff and for trading.</figcaption>
+    </figure>
+    <div class="principles reveal">
+      <div class="card"><h3>The chain decides</h3><p>Balances come from the blockchain. APIs are a convenience.</p></div>
+      <div class="card"><h3>Measure first</h3><p>No new rule gets in without a measured reason.</p></div>
+      <div class="card"><h3>Stop-lines up front</h3><p>Every stage gets a threshold and a stop-line before work begins.</p></div>
+      <div class="card"><h3>Receipts</h3><p>Long runs get logged. Every fold leaves a paper trail.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · STRATEGIES -->
+<section class="slide" id="s5" aria-label="Strategies" data-title="Strategies">
+  <div class="inner">
+    <p class="kicker reveal"><span class="n">05</span> Strategies</p>
+    <h2 class="reveal">One trades live. One is <span class="grad-green">mostly for fun.</span></h2>
+    <div class="grid g2 reveal">
+      <article class="strat">
+        <img src="assets/weather-markets.webp" alt="Vintage weather-station dials next to a green CRT showing a temperature chart" width="1152" height="864" loading="lazy">
+        <div class="body">
+          <span class="badge live">● LIVE · IN THE GREEN</span>
+          <h3>Weather markets</h3>
+          <p>Will tomorrow's high in some city land in a given range? A few traders are consistently good at these. Diamond scans find them, the executor follows their entries against the live book, and a daily PnL check keeps everyone honest.</p>
+        </div>
+      </article>
+      <article class="strat">
+        <img src="assets/post-count.webp" alt="A mechanical tally counter and ticker tape beside an amber CRT showing a histogram" width="1152" height="864" loading="lazy">
+        <div class="body">
+          <span class="badge wip">◐ IN RESEARCH</span>
+          <h3>How many times will Elon post on X this week?</h3>
+          <p>Yes, it's a real market, priced in brackets of post counts. The pipeline already tracks it as its own niche. Whoever reads posting activity fastest wins, and Grok sits right on top of X data. This is the one I want Grok for.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · AGENT TEAM -->
+<section class="slide" id="s6" aria-label="The agent team" data-title="Agent team">
+  <div class="bgart" style="background-image:url('assets/agents-art.webp');opacity:.22" role="img" aria-label="Wall of retro CRT terminals wired to a central switchboard"></div>
+  <div class="inner">
+    <p class="kicker reveal"><span class="n">06</span> The team</p>
+    <h2 class="reveal">40–60 agents. <span class="grad">One operator.</span></h2>
+    <figure class="reveal">
+      <div class="scrollx"><svg class="diagram" viewBox="0 0 1200 380" role="img" aria-labelledby="netT netD">
+        <title id="netT">Multi-agent setup</title>
+        <desc id="netD">40 to 60 agents run in parallel. Claude, Codex, Grok Build and Antigravity work across a MacBook Pro, a headless Mac mini and two VDS servers. Three Grok Bots work in the cloud. Each agent checks a private GitHub inbox for notes from the others. Evgenii is the operator and approves anything that touches money.</desc>
+        <defs>
+          <marker id="ah2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffb547"/></marker>
+          <linearGradient id="hub" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffb547" stop-opacity=".25"/><stop offset="1" stop-color="#ffd27a" stop-opacity=".08"/></linearGradient>
+        </defs>
+        <g font-size="16" fill="#f4f4f6">
+          <text x="0" y="16" class="m" font-size="12" fill="#5d5d6b" letter-spacing="2">LOCAL MACHINES</text>
+          <rect x="0" y="30" width="360" height="90" rx="14" fill="rgba(8,8,12,.85)" stroke="rgba(255,255,255,.16)"/>
+          <text x="20" y="64" font-weight="600">MacBook Pro · M3 Max</text><text x="20" y="92" fill="#9a9aa8" font-size="14">planning and review</text>
+          <rect x="0" y="136" width="360" height="90" rx="14" fill="rgba(8,8,12,.85)" stroke="rgba(255,255,255,.16)"/>
+          <text x="20" y="170" font-weight="600">Mac mini · M5 Pro (headless)</text><text x="20" y="198" fill="#9a9aa8" font-size="14">long runs, nightly jobs</text>
+          <rect x="0" y="242" width="360" height="90" rx="14" fill="rgba(8,8,12,.85)" stroke="rgba(255,255,255,.16)"/>
+          <text x="20" y="276" font-weight="600">2× VDS servers</text><text x="20" y="304" fill="#9a9aa8" font-size="14">data and execution, always on</text>
+          <text x="0" y="364" class="m" font-size="13" fill="#ffd59a">Claude · Codex · Grok Build · Antigravity</text>
+
+          <rect x="440" y="110" width="320" height="140" rx="20" fill="url(#hub)" stroke="#ffb547" stroke-width="1.5"/>
+          <text x="600" y="152" text-anchor="middle" font-weight="650" font-size="19">Private GitHub inbox</text>
+          <text x="600" y="180" text-anchor="middle" fill="#ffe2b0" font-size="14">where agents leave each other notes</text>
+          <text x="600" y="214" text-anchor="middle" class="m" fill="#9a9aa8" font-size="12.5">a note is a request, never an order</text>
+
+          <text x="840" y="16" class="m" font-size="12" fill="#5d5d6b" letter-spacing="2">CLOUD</text>
+          <rect x="840" y="30" width="360" height="118" rx="14" fill="rgba(8,8,12,.85)" stroke="rgba(255,255,255,.16)"/>
+          <text x="860" y="64" font-weight="600">3× Grok Bots · cloud</text>
+          <text x="860" y="92" fill="#9a9aa8" font-size="14">research digests, reviews</text>
+          <text x="860" y="116" fill="#9a9aa8" font-size="14">pick up tasks from Claude and Codex</text>
+          <rect x="840" y="212" width="360" height="120" rx="14" fill="rgba(255,181,71,.08)" stroke="rgba(255,181,71,.45)"/>
+          <text x="860" y="246" font-weight="600">Evgenii · operator</text>
+          <text x="860" y="274" fill="#9a9aa8" font-size="14">sets goals and thresholds</text>
+          <text x="860" y="298" fill="#9a9aa8" font-size="14">says yes or no when money moves</text>
+        </g>
+        <g stroke="#ffb547" stroke-width="1.8" fill="none">
+          <path class="flow-anim" d="M364 75C410 75 400 150 436 160" marker-end="url(#ah2)"/>
+          <path class="flow-anim" d="M364 181H436" marker-end="url(#ah2)"/>
+          <path class="flow-anim" d="M364 287C410 287 400 210 436 200" marker-end="url(#ah2)"/>
+          <path class="flow-anim" d="M836 90C800 90 800 150 764 160" marker-end="url(#ah2)"/>
+          <path d="M836 272C800 272 800 210 764 200" stroke-opacity=".5" stroke-dasharray="3 6" marker-end="url(#ah2)"/>
+        </g>
+        <text x="600" y="290" text-anchor="middle" class="m" fill="#ffb547" font-size="12.5" letter-spacing="1">↻ agents check their own mail</text>
+      </svg></div>
+    </figure>
+    <div class="grid g3 reveal" style="margin-top:14px">
+      <div class="card"><h3>Agents pick up their own mail</h3><p>Each agent checks a private GitHub inbox on its own schedule. Nothing on my machines sits waiting for incoming connections.</p></div>
+      <div class="card"><h3>A note is a request</h3><p>When one agent asks another for something, the request gets judged first. It never runs blindly.</p></div>
+      <div class="card"><h3>No keys in tasks</h3><p>Secrets stay where they live. Money moves when I say so.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · GROK TODAY AND NEXT -->
+<section class="slide" id="s7" aria-label="How I use Grok and what I'd do with the program" data-title="Grok plan">
+  <div class="glow" style="background:var(--amber);right:-30vw;top:-25vw;opacity:.10"></div>
+  <div class="inner">
+    <p class="kicker reveal"><span class="n">07</span> Grok in my setup</p>
+    <h2 class="reveal">Where Grok sits today, and where I want it.</h2>
+    <div class="cols reveal">
+      <div class="col">
+        <h3>Today</h3>
+        <div class="row"><b>Grok Bots</b><span>Write my daily research digest.</span></div>
+        <div class="row"><b>Grok Bots</b><span>Check other agents' work before it lands.</span></div>
+        <div class="row"><b>Grok Bots</b><span>Trade tasks with my local agents, so work keeps moving while I sleep.</span></div>
+        <div class="row"><b>Grok</b><span>Does the outside research on the web, X and papers, and gives me a second opinion on big design calls.</span></div>
+      </div>
+      <div class="col next">
+        <h3>With the program</h3>
+        <div class="row"><b>Grok Build</b><span>Takes over more of the actual coding.</span></div>
+        <div class="row"><b>Grok API</b><span>Feeds X-based signals, starting with the Elon post-count markets.</span></div>
+        <div class="row"><b>Grok Bots</b><span>Watch the live pipeline.</span></div>
+        <div class="row"><b>New models</b><span>Get tried early on a real trading stack.</span></div>
+        <div class="row"><b>Write-ups</b><span>Honest notes on X about what works in agentic trading and what breaks.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · HONEST STATUS -->
+<section class="slide" id="s8" aria-label="Honest status" data-title="Honest status">
+  <div class="bgart" style="background-image:url('assets/hero-curves.webp');opacity:.28;transform:scaleX(-1)" role="img" aria-label="Retro trading desk with glowing CRT monitors"></div>
+  <div class="inner">
+    <p class="kicker reveal"><span class="n">08</span> Honest status</p>
+    <h2 class="reveal" style="font-size:clamp(34px,4.6vw,66px);max-width:18ch">Waiting for Grok 5 to <span class="grad">flip the table.</span></h2>
+    <p class="lede reveal" style="max-width:62ch">I believe in Elon and the xAI mission. Grok and my Grok Bots run my research and monitoring every day. Still, most of my production code today is written by Claude and Codex. I'd like this program to change that. Move the coding seat to Grok Build, and be one of the first people to put Grok 5 to work on a real trading stack.</p>
+    <div class="seat reveal" aria-label="Coding seat">
+      <div class="seat-box"><span class="tag">Coding seat today</span><strong>Claude · Codex</strong></div>
+      <span class="seat-arrow" aria-hidden="true">→</span>
+      <div class="seat-box goal"><span class="tag">The goal</span><strong>Grok Build</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · LET'S TALK -->
+<section class="slide" id="s9" aria-label="Let's talk" data-title="Let's talk">
+  <div class="glow" style="background:var(--amber);left:-25vw;bottom:-35vw"></div>
+  <div class="inner split">
+    <div>
+      <p class="kicker reveal"><span class="n">09</span> Let's talk</p>
+      <h2 class="reveal">Let's <span class="grad">talk.</span></h2>
+      <p class="lede reveal">QuantSolo is a one-person project. Almost a year in, I know Polymarket and Kalshi well: how the markets are built, where the data hides, how to backtest without fooling yourself, and how orders actually fill.</p>
+      <nav class="links reveal" aria-label="Links">
+        <a href="../"><span>Homepage</span><span>jetpunk3000.github.io</span></a>
+        <a href="https://github.com/jetpunk3000" rel="me noopener"><span>GitHub</span><span>github.com/jetpunk3000</span></a>
+      </nav>
+    </div>
+    <aside class="card talk reveal" aria-label="Proposals">
+      <span class="tag">Have a proposal?</span>
+      <h3>Collaboration, research, or building something together</h3>
+      <p>Start a thread in GitHub Discussions.</p>
+      <a class="talk-btn" href="https://github.com/jetpunk3000/jetpunk3000.github.io/discussions" rel="noopener">Open a discussion →</a>
+      <p class="talk-note">Discussions are public, so please keep private details out.</p>
+    </aside>
+  </div>
+</section>
+
+</main>
+<footer class="site"><span><a href="../">← Home</a> · Evgenii · Application to Grok for Builders · personal page, not affiliated with xAI</span><span>No trackers. No cookies.</span></footer>
+
+<div class="progress" aria-hidden="true"></div>
+<script src="assets/deck.js" defer></script>
+</body>
+</html>
